@@ -7,18 +7,6 @@ void min_of_two() {
     (void)m;
 }
 
-void mod_cycle() {
-    int acc = 0;
-    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
-    (void)acc;
-}
-
-void count_down() {
-    int acc = 0;
-    for (int i = 8; i > 0; --i) acc += i;
-    (void)acc;
-}
-
 void sum_range() {
     int acc = 0;
     for (int i = 10; i <= 20; ++i) acc += i;
@@ -26,17 +14,13 @@ void sum_range() {
 }
 
 extern "C" int frost_marble();
-extern "C" void mellow_signal();
-extern "C" void verdant_bridge();
-extern "C" void serene_grove();
+extern "C" void cobalt_maple();
+extern "C" void mellow_crescent();
 
 int main() {
     min_of_two();
-    mod_cycle();
-    count_down();
     sum_range();
-    mellow_signal();
-    verdant_bridge();
-    serene_grove();
+    cobalt_maple();
+    mellow_crescent();
     return frost_marble();
 }
