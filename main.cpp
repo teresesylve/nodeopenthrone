@@ -13,14 +13,28 @@ void sum_range() {
     (void)acc;
 }
 
+void mod_cycle() {
+    int acc = 0;
+    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
+    (void)acc;
+}
+
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
 extern "C" int frost_marble();
-extern "C" void cobalt_maple();
-extern "C" void mellow_crescent();
+extern "C" void calm_meadow();
+extern "C" void quiet_crescent();
 
 int main() {
     min_of_two();
     sum_range();
-    cobalt_maple();
-    mellow_crescent();
+    mod_cycle();
+    count_down();
+    calm_meadow();
+    quiet_crescent();
     return frost_marble();
 }
