@@ -13,12 +13,6 @@ void sum_range() {
     (void)acc;
 }
 
-void mod_cycle() {
-    int acc = 0;
-    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
-    (void)acc;
-}
-
 void count_down() {
     int acc = 0;
     for (int i = 8; i > 0; --i) acc += i;
@@ -39,21 +33,20 @@ void leading_zeros() {
 }
 
 extern "C" int frost_marble();
-extern "C" void sable_fjord();
-extern "C" void vivid_prism();
-extern "C" void still_quartz();
-extern "C" void quiet_prism();
+extern "C" void golden_thorn();
+extern "C" void subtle_boulder();
+extern "C" void lunar_vale();
+extern "C" void silver_lantern();
 
 int main() {
     min_of_two();
     sum_range();
-    mod_cycle();
     count_down();
     bit_flip();
     leading_zeros();
-    sable_fjord();
-    vivid_prism();
-    still_quartz();
-    quiet_prism();
+    golden_thorn();
+    subtle_boulder();
+    lunar_vale();
+    silver_lantern();
     return frost_marble();
 }
